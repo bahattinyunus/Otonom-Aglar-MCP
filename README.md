@@ -126,3 +126,7 @@ Lütfen katkıda bulunmadan önce projenin kök dizininde bulunan **CONTRIBUTING
   <b>Meta-Engineering Research Lab</b> bünyesinde, dijital dünyada otonomiyi inşa etmek gayesiyle <i>Dijital Seyyah</i> tarafından tasarlanmıştır. <br>
   (2026)
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
